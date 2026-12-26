@@ -10,3 +10,8 @@ Scenario: Open the blog section from the home page
 Given I am on the QA Masters blog page
 When I open the blog section
 Then I should see the blog content section
+
+@blog
+Scenario: Verify the blog page heading is displayed
+Given I am on the QA Masters blog page
+Then I should see the blog page heading "Train With QA Masters"

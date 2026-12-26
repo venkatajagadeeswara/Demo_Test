@@ -560,23 +560,9 @@ Internal execution:
 
 ## 17. Current Framework Status
 
-Current completed area:
+Implemented feature areas include Home, Blog, Shop, Contact, My Account, Cart, and Curriculum. The Cart and Curriculum scenarios reuse step definitions from `home.step.ts`; they do not have separate step-definition files.
 
-- Home page feature
-- Home page step definitions
-- Home page object
-- Browser setup and teardown
-- Screenshot on failure
-- Cucumber HTML and JSON report setup
-- Allure result generation script
-
-Current placeholder area:
-
-- `blog.feature` is currently empty.
-- `blog.step.ts` currently has imports only.
-- `Blog.page.ts` has page object locators and methods ready for future blog tests.
-
-This means the Home module is ready for demonstration and practice. The Blog module can be used as an assignment or next enhancement.
+The framework also includes page objects, Playwright setup and teardown in `world.ts`, failure screenshots and traces, Cucumber HTML and JSON reports, and an Allure result-generation script. The Blog feature and its step definitions are implemented rather than placeholders.
 
 ## 18. Good Practices Used In This Framework
 
